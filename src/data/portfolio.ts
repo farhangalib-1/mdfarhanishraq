@@ -240,12 +240,14 @@ export const STACK_CATEGORIES: StackCategory[] = [
         note: "Modern UI Components",
         level: "Core",
         color: "#38BDF8",
+        logo: "/images/tech-stacks/heroui-logo-png_seeklogo-653371.png",
       },
       {
         name: "DaisyUI",
         note: "Rapid UI Primitives",
         level: "Core",
         color: "#A78BFA",
+        logo: "/images/tech-stacks/daisyUI.jpg",
       },
       {
         name: "Vite",
@@ -255,22 +257,11 @@ export const STACK_CATEGORIES: StackCategory[] = [
         logo: "/images/tech-stacks/vite.png",
       },
       {
-        name: "Context API",
-        note: "Global State Flow",
-        level: "Core",
-        color: "#38BDF8",
-      },
-      {
-        name: "React Hook Form",
-        note: "Validated Forms",
-        level: "Core",
-        color: "#F472B6",
-      },
-      {
         name: "React Router",
         note: "SPA Navigation",
         level: "Core",
         color: "#FB7185",
+        logo: "/images/tech-stacks/reactRouter.svg",
       },
     ],
   },
