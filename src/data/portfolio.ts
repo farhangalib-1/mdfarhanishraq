@@ -72,7 +72,7 @@ export const PROFILE = {
     "Aspiring Forward Deployment Engineer",
   ],
   location: "Rajshahi, Bangladesh",
-  email: "farhangalib.cumilla@gmail.com",
+  email: "farhangalib.cumilla1@gmail.com",
   phone: "+880 1827-561764",
   phoneHref: "tel:+8801827561764",
   linkedin: "https://linkedin.com/in/md-farhan-ishraq1",
