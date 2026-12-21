@@ -43,8 +43,7 @@ export function ContactSection({ onOpenResume }: ContactSectionProps) {
       `Portfolio Inquiry from ${name.trim() || "Visitor"}`
     );
     const body = encodeURIComponent(
-      `Hi Farhan,\n\n${message.trim()}\n\nBest,\n${name.trim()}${
-        email.trim() ? `\nReply-to: ${email.trim()}` : ""
+      `Hi Farhan,\n\n${message.trim()}\n\nBest,\n${name.trim()}${email.trim() ? `\nReply-to: ${email.trim()}` : ""
       }`
     );
     window.location.href = `mailto:${PROFILE.email}?subject=${subject}&body=${body}`;
@@ -280,8 +279,7 @@ export function ContactSection({ onOpenResume }: ContactSectionProps) {
               {PROFILE.monogram}
             </span>
             <span>
-              © {new Date().getFullYear()} {PROFILE.fullName}. Crafted with
-              Next.js &amp; Tailwind CSS.
+              © {new Date().getFullYear()} {PROFILE.fullName}
             </span>
           </div>
 
